@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Maroon theme overrides */
+  --color-maroon-50: #fbf2f4;
+  --color-maroon-100: #f6e3e7;
+  --color-maroon-200: #eecacf;
+  --color-maroon-300: #e0a3ac;
+  --color-maroon-400: #cd7482;
+  --color-maroon-500: #b5495b;
+  --color-maroon-600: #9a3344;
+  --color-maroon-700: #800020;
+  --color-maroon-800: #6b001a;
+  --color-maroon-900: #570014;
+  --color-maroon-950: #2c000a;
+
+  /* Overwrite Blue to Maroon to seamlessly swap accents across the app */
+  --color-blue-50: #fbf2f4;
+  --color-blue-100: #f6e3e7;
+  --color-blue-200: #eecacf;
+  --color-blue-300: #e0a3ac;
+  --color-blue-400: #cd7482;
+  --color-blue-500: #800020;
+  --color-blue-600: #800020;
+  --color-blue-700: #6b001a;
+  --color-blue-800: #570014;
+  --color-blue-900: #42000f;
+  --color-blue-950: #2c000a;
+
+  /* Overwrite Sky and Indigo to Maroon as well to remove uncoordinated blue-shades */
+  --color-sky-50: #fbf2f4;
+  --color-sky-100: #f6e3e7;
+  --color-sky-200: #eecacf;
+  --color-sky-300: #e0a3ac;
+  --color-sky-400: #cd7482;
+  --color-sky-500: #800020;
+  --color-sky-600: #800020;
+  --color-sky-700: #6b001a;
+  --color-sky-800: #570014;
+  --color-sky-900: #42000f;
+
+  --color-indigo-50: #fbf2f4;
+  --color-indigo-100: #f6e3e7;
+  --color-indigo-200: #eecacf;
+  --color-indigo-300: #e0a3ac;
+  --color-indigo-400: #cd7482;
+  --color-indigo-500: #800020;
+  --color-indigo-600: #800020;
+  --color-indigo-700: #6b001a;
+
+  /* Overwrite Emerald (Reseller theme) to match our maroon palette */
+  --color-emerald-50: #fbf2f4;
+  --color-emerald-100: #f6e3e7;
+  --color-emerald-200: #eecacf;
+  --color-emerald-300: #e0a3ac;
+  --color-emerald-400: #cd7482;
+  --color-emerald-500: #800020;
+  --color-emerald-600: #800020;
+  --color-emerald-700: #6b001a;
+  --color-emerald-800: #570014;
+  --color-emerald-900: #42000f;
+
+  /* Lightgray mapping for primary light gray background requirements */
+  --color-lightgray: #F2F2F2;
+  --color-slate-50: #F2F2F2;
+  --color-slate-100: #EAEAEA;
+}
+
+/* Custom background animations for Hero section decoration */
+@keyframes bg-float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(3deg); }
+}
+
+@keyframes bg-drift {
+  0%, 100% { transform: translateX(0px) translateY(0px) rotate(0deg); }
+  50% { transform: translateX(15px) translateY(-8px) rotate(-3deg); }
+}
+
+@keyframes bg-slowzoom {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.08) rotate(2deg); }
+}
+
+.animate-bg-float {
+  animation: bg-float 7s ease-in-out infinite;
+}
+
+.animate-bg-drift {
+  animation: bg-drift 9s ease-in-out infinite;
+}
+
+.animate-bg-slowzoom {
+  animation: bg-slowzoom 12s ease-in-out infinite;
+}
+
+/* Custom scrollbar for premium touch */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 0, 32, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 0, 32, 0.4);
+}
+
+html, body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode transition helper */
+.dark-mode-transition {
+  transition: background-color 0.3s ease, border-color 0.3s ease, text-color 0.3s ease;
+}

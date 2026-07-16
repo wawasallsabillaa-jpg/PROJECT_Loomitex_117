@@ -1,0 +1,6 @@
+{
+  "name": "TextileHub",
+  "description": "Solusi Digital untuk Pemasaran Produk Tekstil Indonesia - Menghubungkan supplier kain, konveksi, reseller, dan pembeli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
